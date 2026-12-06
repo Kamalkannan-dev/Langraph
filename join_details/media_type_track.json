@@ -1,0 +1,6 @@
+{
+	"table1":"media_type mt",
+	"table2":"track trk",
+	"join_condition":"mt.media_type_id = trk.media_type_id",
+	"relationship":"One media type has many tracks"
+}

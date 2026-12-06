@@ -1,0 +1,6 @@
+{
+	"table1":"customer cus",
+	"table2":"invoice inv",
+	"join_condition":"cus.customer_id = inv.customer_id",
+	"relationship":"One customer has many invoices"
+}

@@ -1,0 +1,6 @@
+{
+	"table1":"genre gen",
+	"table2":"track trk",
+	"join_condition":"gen.genre_id = trk.genre_id",
+	"relationship":"One genre has many tracks"
+}

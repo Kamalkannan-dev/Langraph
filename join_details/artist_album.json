@@ -1,0 +1,6 @@
+{
+	"table1":"artist art",
+	"table2":"album alb",
+	"join_condition":"art.artist_id = alb.artist_id",
+	"relationship":"One artist has many albums"
+}

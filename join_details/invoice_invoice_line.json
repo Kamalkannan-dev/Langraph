@@ -1,0 +1,6 @@
+{
+	"table1":"invoice inv",
+	"table2":"invoice_line il",
+	"join_condition":"inv.invoice_id = il.invoice_id",
+	"relationship":"One invoice has many invoice lines"
+}

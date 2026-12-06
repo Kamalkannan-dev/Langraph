@@ -1,0 +1,6 @@
+{
+	"table1":"playlist pl",
+	"table2":"playlist_track plt",
+	"join_condition":"pl.playlist_id = plt.playlist_id",
+	"relationship":"One playlist has many tracks through playlist_track"
+}

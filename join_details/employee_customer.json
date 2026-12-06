@@ -1,0 +1,6 @@
+{
+	"table1":"employee emp",
+	"table2":"customer cus",
+	"join_condition":"emp.employee_id = cus.support_rep_id",
+	"relationship":"One employee (sales support agent) supports many customers"
+}

@@ -1,0 +1,6 @@
+{
+	"table1":"track trk",
+	"table2":"invoice_line il",
+	"join_condition":"trk.track_id = il.track_id",
+	"relationship":"One track is sold in many invoice lines"
+}

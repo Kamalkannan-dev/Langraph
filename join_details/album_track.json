@@ -1,0 +1,6 @@
+{
+	"table1":"album alb",
+	"table2":"track trk",
+	"join_condition":"alb.album_id = trk.album_id",
+	"relationship":"One album has many tracks"
+}
