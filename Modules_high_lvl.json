@@ -1,0 +1,18 @@
+[
+	{
+		"module":"music catalog",
+		"description":"Handles the digital music catalog: artists, their albums and the tracks of each album. Every track has a genre, a media type (file format), composer, duration in milliseconds, size in bytes and a unit price."
+	},
+	{
+		"module":"playlist",
+		"description":"Manages user playlists. A playlist is a named collection of tracks; a track can belong to many playlists and a playlist can contain many tracks."
+	},
+	{
+		"module":"sales",
+		"description":"Manages customers and their purchases. A customer places invoices; each invoice has one or more invoice lines, each line being the purchase of one track with unit price and quantity. Used for revenue, sales by country/genre/artist and customer spending analysis."
+	},
+	{
+		"module":"employee",
+		"description":"Manages company employees, their job titles, hire details and reporting hierarchy (manager of each employee). Sales support agents are assigned to customers."
+	}
+]

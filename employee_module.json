@@ -1,0 +1,7 @@
+{
+	"module":"Employee",
+	"description":"Manages company employees, their job titles, hire details and reporting hierarchy (manager of each employee). Sales support agents are assigned to customers.",
+	"tables":[
+		"employee"
+	]
+}

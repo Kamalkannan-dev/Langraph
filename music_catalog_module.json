@@ -1,0 +1,11 @@
+{
+	"module":"Music catalog",
+	"description":"Handles the digital music catalog: artists, their albums and the tracks of each album. Every track has a genre, a media type (file format), composer, duration in milliseconds, size in bytes and a unit price.",
+	"tables":[
+		"artist",
+		"album",
+		"track",
+		"genre",
+		"media_type"
+	]
+}

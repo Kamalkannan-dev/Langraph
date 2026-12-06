@@ -1,0 +1,9 @@
+{
+	"module":"Sales",
+	"description":"Manages customers and their purchases. A customer places invoices; each invoice has one or more invoice lines, each line being the purchase of one track with unit price and quantity. Used for revenue, sales by country/genre/artist and customer spending analysis.",
+	"tables":[
+		"customer",
+		"invoice",
+		"invoice_line"
+	]
+}

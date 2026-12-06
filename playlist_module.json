@@ -1,0 +1,8 @@
+{
+	"module":"Playlist",
+	"description":"Manages user playlists. A playlist is a named collection of tracks; a track can belong to many playlists and a playlist can contain many tracks.",
+	"tables":[
+		"playlist",
+		"playlist_track"
+	]
+}

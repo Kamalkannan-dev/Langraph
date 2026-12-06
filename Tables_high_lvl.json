@@ -1,0 +1,127 @@
+[
+	{
+		"table_name":"artist",
+		"module":"Music catalog",
+		"description":"Stores all music artists (singers, bands, composers, orchestras).",
+		"business_concepts":[
+			"Artist",
+			"Band",
+			"Singer",
+			"Artist name"
+		]
+	},
+	{
+		"table_name":"album",
+		"module":"Music catalog",
+		"description":"Stores all albums. Each album belongs to one artist and contains many tracks.",
+		"business_concepts":[
+			"Album",
+			"Album title",
+			"Artist albums",
+			"Discography"
+		]
+	},
+	{
+		"table_name":"track",
+		"module":"Music catalog",
+		"description":"Stores all tracks (songs/videos) available for sale, with album, genre, media type, composer, duration, size and unit price.",
+		"business_concepts":[
+			"Track",
+			"Song",
+			"Composer",
+			"Track duration",
+			"Track size",
+			"Track price"
+		]
+	},
+	{
+		"table_name":"genre",
+		"module":"Music catalog",
+		"description":"Stores music genres like Rock, Jazz, Metal, Pop, Classical.",
+		"business_concepts":[
+			"Genre",
+			"Music style",
+			"Music category"
+		]
+	},
+	{
+		"table_name":"media_type",
+		"module":"Music catalog",
+		"description":"Stores the media types (file formats) of tracks like MPEG audio file, AAC audio file, Protected MPEG-4 video file.",
+		"business_concepts":[
+			"Media type",
+			"File format",
+			"Audio format",
+			"Video format"
+		]
+	},
+	{
+		"table_name":"playlist",
+		"module":"Playlist",
+		"description":"Stores playlists. A playlist is a named collection of tracks.",
+		"business_concepts":[
+			"Playlist",
+			"Playlist name"
+		]
+	},
+	{
+		"table_name":"playlist_track",
+		"module":"Playlist",
+		"description":"Bridge table linking playlists and tracks (many-to-many). One row per track in a playlist.",
+		"business_concepts":[
+			"Playlist tracks",
+			"Tracks of a playlist",
+			"Playlists of a track"
+		]
+	},
+	{
+		"table_name":"customer",
+		"module":"Sales",
+		"description":"Stores customer details including name, company, address, contact details and the employee (sales support agent) assigned to the customer.",
+		"business_concepts":[
+			"Customer",
+			"Customer location/country",
+			"Customer contact",
+			"Support representative"
+		]
+	},
+	{
+		"table_name":"invoice",
+		"module":"Sales",
+		"description":"Stores invoices (purchases/orders) of customers with invoice date, billing address and total amount.",
+		"business_concepts":[
+			"Invoice",
+			"Order",
+			"Purchase",
+			"Sales",
+			"Revenue",
+			"Billing address",
+			"Invoice date"
+		]
+	},
+	{
+		"table_name":"invoice_line",
+		"module":"Sales",
+		"description":"Stores the line items of each invoice. Each line is the purchase of one track with the unit price and quantity.",
+		"business_concepts":[
+			"Invoice line",
+			"Order item",
+			"Track sales",
+			"Quantity sold",
+			"Line amount"
+		]
+	},
+	{
+		"table_name":"employee",
+		"module":"Employee",
+		"description":"Stores employees with job title, manager (reports_to), birth and hire dates, address and contact details. Sales support agents are linked to customers.",
+		"business_concepts":[
+			"Employee",
+			"Job title",
+			"Manager",
+			"Reporting hierarchy",
+			"Hire date",
+			"Sales support agent"
+		]
+	}
+]
